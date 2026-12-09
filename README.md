@@ -64,6 +64,9 @@ I work with <b>React, Next.js and TypeScript</b>, caring about performance, clea
 
 <p align="center">
   <a href="https://github.com/fatimanass1"><img src="https://img.shields.io/badge/GitHub-fatimanass1-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/fatimanasser1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:fanasser36550@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://fatima-nasser.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,14,18,24&section=footer" width="100%" alt="footer" />
