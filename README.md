@@ -40,14 +40,20 @@ I work with <b>React, Next.js and TypeScript</b>, caring about performance, clea
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css&perline=6" alt="core" />
 </p>
 
+### ⚙️ Data & API
+<p align="center">
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" />
+  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+</p>
+
 ### 🎨 UI & Styling
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tailwind" alt="ui" />
+  <img src="https://skillicons.dev/icons?i=tailwind,figma&perline=2" alt="ui" />
 </p>
 
 ### 🧰 Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=4" alt="tools" />
 </p>
 
 ---
