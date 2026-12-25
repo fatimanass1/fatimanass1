@@ -58,14 +58,6 @@ I work with <b>React, Next.js and TypeScript</b>, caring about performance, clea
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=fatimanass1&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=ec4899&currStreakLabel=c084fc" alt="streak" />
-</div>
-
----
-
 ## 📫 Let's Connect
 
 <p align="center">
